@@ -76,9 +76,7 @@ git add*(별) 누르면 자료가 한꺼번에 다 올라간다.
 git config --global --unset user.name "hongsinyoung" 홍신영파일을지
 
 우겠다
-git config --global --unset user.email "purunjuice@naver.com" 홍신
-
-영파일을지우겠다
+git config --global --unset user.email "purunjuice@naver.com" 파일을지우겠다
 
 ★파일중요한정보 이그노(제외)시키는방법
 https://www.gitignore.io/
