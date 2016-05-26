@@ -20,6 +20,7 @@
 * [[이미지 태그]]
 * [[block,inline 태그]]
 * [[text태그]]
+* [[table태그]]
 
 ## user 삭제하는법
 
