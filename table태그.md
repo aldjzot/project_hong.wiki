@@ -1,5 +1,5 @@
 ````
-``````# table 속성
+# table 속성
 
 ** html:input 입력 
     엘리먼트<input/>
@@ -23,6 +23,13 @@
 
 
 인풋자체가 라벨이 될수있다
+
+*<th colspan "합칠 열의 갯수 "> 내용</th>
+*<td colspan "합칠 열의 갯수">내용</td>
+
+*<th rowspan "합칠 행의 갯수 "> 내용</th>
+*<td rowspan "합칠 행의 갯수">내용</td>
+ 
 
 
 .placeholder -> 네모박스 창안에 아이디또는 비번이라는 흐린글씨 입력
